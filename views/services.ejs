@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><%- include('partials/head', { pageTitle, site }) %></head>
+<body>
+  <div class="container">
+    <%- include('partials/navbar', { pageTitle, site }) %>
+
+    <section class="page-head">
+      <h1>Our Services</h1>
+      <p class="muted">Residential and commercial snow removal with optional deicing.</p>
+    </section>
+
+    <section class="section">
+      <div class="grid grid-4">
+        <% services.forEach(item => { %>
+          <div class="card">
+            <h3><%= item.title %></h3>
+            <p class="muted"><%= item.desc %></p>
+            <a class="link" href="/quote">Request pricing →</a>
+          </div>
+        <% }) %>
+      </div>
+    </section>
+
+    <section class="section callout">
+      <div>
+        <h2>Need urgent help during a storm?</h2>
+        <p class="muted">We offer 24/7 emergency response depending on availability.</p>
+      </div>
+      <a class="btn btn-dark" href="/contact">Call / Message Us</a>
+    </section>
+
+    <%- include('partials/footer', { site }) %>
+  </div>
+</body>
+</html>
+```

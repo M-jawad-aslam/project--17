@@ -1,0 +1,13 @@
+<nav class="nav">
+  <a class="logo" href="/"><%= site.name %></a>
+
+  <ul class="nav-links">
+    <li><a href="/" class="<%= pageTitle==='Home' ? 'active' : '' %>">Home</a></li>
+    <li><a href="/services" class="<%= pageTitle==='Services' ? 'active' : '' %>">Services</a></li>
+    <li><a href="/about" class="<%= pageTitle==='About' ? 'active' : '' %>">About</a></li>
+    <li><a href="/testimonials" class="<%= pageTitle==='Testimonials' ? 'active' : '' %>">Testimonials</a></li>
+    <li><a href="/contact"  class="<%= pageTitle==='Contact' ? 'active' : '' %>">Contact</a></li>
+  </ul>
+
+  <a class="btn btn-dark" href="/quote">Get Free Quote</a>
+</nav>

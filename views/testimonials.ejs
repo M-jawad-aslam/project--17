@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><%- include('partials/head', { pageTitle, site }) %></head>
+<body>
+  <div class="container">
+    <%- include('partials/navbar', { pageTitle, site }) %>
+
+    <section class="page-head">
+      <h1>Testimonials</h1>
+      <p class="muted">What customers say about our winter services.</p>
+    </section>
+
+    <section class="section">
+      <div class="grid grid-2">
+        <% testimonials.forEach(t => { %>
+          <div class="card">
+            <p class="quote">"<%= t.text %>"</p>
+            <p><strong>- <%= t.client %></strong></p>
+          </div>
+        <% }) %>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="row between">
+        <div>
+          <h2>Want results like this?</h2>
+          <p class="muted">Request a quote and we’ll respond quickly.</p>
+        </div>
+        <a class="btn btn-dark" href="/quote">Get Free Quote</a>
+      </div>
+    </section>
+
+    <%- include('partials/footer', { site }) %>
+  </div>
+</body>
+</html>

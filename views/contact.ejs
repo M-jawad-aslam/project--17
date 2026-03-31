@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><%- include('partials/head', { pageTitle, site }) %></head>
+<body>
+  <div class="container">
+    <%- include('partials/navbar', { pageTitle, site }) %>
+
+    <section class="page-head">
+      <h1>Contact</h1>
+      <p class="muted">Send a message. We’ll get back to you.</p>
+    </section>
+
+    <% if (sent) { %>
+      <div class="alert success">Your message was sent (demo). We will contact you soon.</div>
+    <% } %>
+
+    <section class="section">
+      <div class="grid grid-2">
+        <div class="card">
+          <h2>Contact Info</h2>
+          <p class="muted"><strong>Phone:</strong> <%= site.phone %></p>
+          <p class="muted"><strong>Email:</strong> <%= site.email %></p>
+          <p class="muted">Hours: 24/7 during storm events (seasonal availability).</p>
+        </div>
+
+        <form class="card form" method="POST" action="/contact">
+          <label>Name</label>
+          <input name="name" required placeholder="Your name" />
+
+          <label>Email</label>
+          <input name="email" type="email" required placeholder="you@example.com" />
+
+          <label>Message</label>
+          <textarea name="message" rows="5" required placeholder="How can we help?"></textarea>
+
+          <button class="btn btn-dark" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <%- include('partials/footer', { site }) %>
+  </div>
+</body>
+</html>
+```

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><%- include('partials/head', { pageTitle, site }) %></head>
+<body>
+  <div class="container">
+    <%- include('partials/navbar', { pageTitle, site }) %>
+
+    <section class="page-head">
+      <h1>About Us</h1>
+      <p class="muted">Locally owned snow and ice management with safety-first operations.</p>
+    </section>
+
+    <section class="about">
+      <div>
+        <img class="round-img" src="https://picsum.photos/id/315/700/700" alt="Team" />
+      </div>
+      <div>
+        <h2>Your trusted snow & ice partner</h2>
+        <p class="muted">
+          We help homeowners and businesses stay safe and open during winter storms.
+          Our team uses modern equipment and clear processes to deliver consistent results.
+        </p>
+
+        <div class="grid grid-2">
+          <div class="card small">
+            <h3>Licensed & Insured</h3>
+            <p class="muted">Peace of mind on every visit.</p>
+          </div>
+          <div class="card small">
+            <h3>24/7 Response</h3>
+            <p class="muted">Storm coverage and emergency support.</p>
+          </div>
+          <div class="card small">
+            <h3>Transparent Pricing</h3>
+            <p class="muted">Clear estimates—no surprises.</p>
+          </div>
+          <div class="card small">
+            <h3>Safety Focused</h3>
+            <p class="muted">Deicing options to reduce risk.</p>
+          </div>
+        </div>
+
+        <div class="row gap">
+          <a class="btn btn-dark" href="/quote">Get a Quote</a>
+          <a class="btn btn-outline" href="/contact">Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <%- include('partials/footer', { site }) %>
+  </div>
+</body>
+</html>
+```

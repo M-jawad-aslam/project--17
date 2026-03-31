@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><%- include('partials/head', { pageTitle, site }) %></head>
+<body>
+  <div class="container">
+    <%- include('partials/navbar', { pageTitle, site }) %>
+
+    <section class="page-head">
+      <h1>Get a Free Quote</h1>
+      <p class="muted">Tell us about your property and required service.</p>
+    </section>
+
+    <% if (submitted) { %>
+      <div class="alert success">Quote request submitted (demo). We will contact you soon.</div>
+    <% } %>
+
+    <section class="section">
+      <form class="card form wide" method="POST" action="/quote">
+        <div class="grid grid-2">
+          <div>
+            <label>Full Name</label>
+            <input name="fullName" required placeholder="John Doe" />
+          </div>
+          <div>
+            <label>Phone</label>
+            <input name="phone" required placeholder="+1..." />
+          </div>
+          <div>
+            <label>Email</label>
+            <input name="email" type="email" required placeholder="you@example.com" />
+          </div>
+          <div>
+            <label>Property Type</label>
+            <select name="propertyType" required>
+              <option value="Residential">Residential</option>
+              <option value="Commercial">Commercial</option>
+            </select>
+          </div>
+        </div>
+
+        <label>Address</label>
+        <input name="address" required placeholder="Street, City, Zip" />
+
+        <label>Service Needed</label>
+        <select name="service" required>
+          <option>Residential Snow Plowing</option>
+          <option>Commercial Snow Removal</option>
+          <option>Ice Control & Deicing</option>
+          <option>Preventative Salting</option>
+        </select>
+
+        <label>Notes</label>
+        <textarea name="notes" rows="5" placeholder="Anything we should know?"></textarea>
+
+        <button class="btn btn-dark" type="submit">Submit Quote Request</button>
+      </form>
+    </section>
+
+    <%- include('partials/footer', { site }) %>
+  </div>
+</body>
+</html>

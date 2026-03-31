@@ -1,0 +1,32 @@
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <h3><%= site.name %></h3>
+      <p class="muted">Your reliable winter maintenance partner.</p>
+      <p class="muted"><strong>Phone:</strong> <%= site.phone %></p>
+      <p class="muted"><strong>Email:</strong> <%= site.email %></p>
+    </div>
+
+    <div>
+      <h4>Pages</h4>
+      <a href="/">Home</a>
+      <a href="/services">Services</a>
+      <a href="/about">About</a>
+      <a href="/testimonials">Testimonials</a>
+      <a href="/contact">Contact</a>
+    </div>
+
+    <div>
+      <h4>Services</h4>
+      <span class="muted">Residential</span>
+      <span class="muted">Commercial</span>
+      <span class="muted">Deicing</span>
+      <span class="muted">Salting</span>
+    </div>
+  </div>
+
+  <div class="copyright">
+    © <%= new Date().getFullYear() %> <%= site.name %>. All rights reserved.
+  </div>
+</footer>
+```

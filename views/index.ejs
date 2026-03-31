@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><%- include('partials/head', { pageTitle, site}) %></head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<body>
+  <div class="container">
+    <%- include('partials/navbar', { pageTitle, site }) %>
+
+    <section class="hero">
+      <div class="hero-left">
+        <h1><%= hero.heading %></h1>
+        <p class="muted"><%= hero.description %></p>
+        <div class="row gap">
+          <a class="btn btn-dark" href="/services">Explore Services</a>
+          <a class="btn btn-outline" href="/contact">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <img class="hero-img" src="https://picsum.photos/id/99/900/550" alt="Snow removal" />
+        <div class="thumbs">
+          <img src="https://picsum.photos/id/268/220/140" alt="" />
+          <img src="https://picsum.photos/id/83/220/140" alt="" />
+          <img src="https://picsum.photos/id/315/220/140" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <% stats.forEach(s => { %>
+        <div class="stat">
+          <h3><%= s.count %></h3>
+          <p class="muted"><%= s.label %></p>
+        </div>
+      <% }) %>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Popular Services</h2>
+        <a class="link" href="/services">View all →</a>
+      </div>
+
+      <div class="grid grid-4">
+        <% services.forEach(item => { %>
+          <div class="card">
+            <h3><%= item.title %></h3>
+            <p class="muted"><%= item.desc %></p>
+          </div>
+        <% }) %>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Customer Testimonials</h2>
+        <a class="link" href="/testimonials">Read more →</a>
+      </div>
+
+      <div class="grid grid-2">
+        <% testimonials.slice(0,2).forEach(t => { %>
+          <div class="card">
+            <p class="quote">"<%= t.text %>"</p>
+            <p><strong>- <%= t.client %></strong></p>
+          </div>
+        <% }) %>
+      </div>
+    </section>
+
+    <%- include('partials/footer', { site }) %>
+  </div>
+</body>
+</html>
